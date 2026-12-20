@@ -1,0 +1,53 @@
+{
+  "interpretation": "Synthetic test metadata only.",
+  "provenance": {
+    "provider_mode": "deterministic synthetic fixture",
+    "query": "No research query; test data only.",
+    "retrieved_at": "No retrieval performed.",
+    "source_urls": []
+  },
+  "report_type": "literature_metadata_and_user_notes",
+  "schema_version": "1.0",
+  "selected_citations": [
+    {
+      "authors": [],
+      "issue": "",
+      "journal": "Synthetic fixture",
+      "pages": "",
+      "pmid": "90000001",
+      "publication_date": "",
+      "source_url": "",
+      "title": "Synthetic screening fixture record A",
+      "user_note": "",
+      "user_uncertainty": "",
+      "volume": ""
+    },
+    {
+      "authors": [],
+      "issue": "",
+      "journal": "Synthetic fixture",
+      "pages": "",
+      "pmid": "90000002",
+      "publication_date": "",
+      "source_url": "",
+      "title": "Synthetic screening fixture record B",
+      "user_note": "",
+      "user_uncertainty": "",
+      "volume": ""
+    },
+    {
+      "authors": [],
+      "issue": "",
+      "journal": "Synthetic fixture",
+      "pages": "",
+      "pmid": "90000003",
+      "publication_date": "",
+      "source_url": "",
+      "title": "Synthetic screening fixture record C",
+      "user_note": "",
+      "user_uncertainty": "",
+      "volume": ""
+    }
+  ],
+  "selected_record_count": 3
+}
